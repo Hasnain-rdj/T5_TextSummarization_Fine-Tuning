@@ -1,0 +1,103 @@
+# Dataset files (not included in repo)
+cnn_dailymail/train.csv
+cnn_dailymail/validation.csv
+cnn_dailymail/test.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# PyTorch
+*.pth
+*.pt
+
+# Training outputs (exclude from repo)
+t5-finetuned-summarization/
+t5-checkpoints/
+t5-summarization-checkpoints/
+checkpoint-*/
+runs/
+logs/
+
+# Processed data files
+comprehensive_processed_data.pkl
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Weights & Biases
+wandb/
+
+# Cache
+.cache/
+*.cache
+
+# Large model files (we keep only final_model)
+# Exclude intermediate checkpoints
+*.safetensors.index.json
+pytorch_model.bin
+model.safetensors
+training_args.bin
+
+# However, INCLUDE the final model directory
+!final_model/
+!final_model/**
+
+# INCLUDE these essential files
+!T5_Fine_Tuning.ipynb
+!t5_finetuned_model.pkl
+!README.md
+!.gitignore
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# OS generated files
+Thumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
